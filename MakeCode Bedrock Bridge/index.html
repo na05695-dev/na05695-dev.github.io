@@ -193,7 +193,7 @@
           </li>
           <li>
             <h3>Minecraft から接続</h3>
-            <p>「設定 → 一般 → WebSocket を有効にする」をオフにします。チートが有効なワールドに入り、チャットでこのコマンドを送ります。</p>
+            <p>「設定 → 一般」で「WebSocket を有効にする」をオンにします。接続を安定させるため、「暗号化された WebSocket の要求」はオフにしてください。チートが有効なワールドに入り、チャットでこのコマンドを送ります。</p>
             <div class="command">
               <code id="connect-command">/connect 127.0.0.1:19135</code>
               <button class="copy" type="button" data-copy="connect-command" aria-describedby="connect-status">コピー</button>
@@ -271,7 +271,7 @@
         </details>
         <details>
           <summary>暗号化の設定はどうしますか？</summary>
-          <p>Minecraft の「暗号化された WebSocket の要求」はオンのまま、どちらの版でも接続できます。</p>
+          <p>接続を安定させるため、Minecraft の「暗号化された WebSocket の要求」はオフがおすすめです。Node.js 版、EXE 版のどちらも同じ設定です。</p>
         </details>
       </div>
     </section>
